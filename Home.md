@@ -25,6 +25,6 @@ if ($res->status == 'OK') {
    }
 }
 else {
-   echo $res->message; // if status is not OK, this will be a description of the error
+   echo $res->message; // this will be a description of the error
 }
 ```
