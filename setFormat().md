@@ -1,0 +1,25 @@
+```php
+$GraphicMailApi->setFormat($option);
+```
+
+Input | ? | Notes
+---|---|---
+`$option`|required|Must be a string, `PascalCase`, `camelCase` or `snake_case`
+
+## Description
+
+Set the format that object keys will be returned in.
+
+## Returns
+
+`true` on success.
+
+##Exceptions
+
+Will throw an exception if `$option` is not a valid string.
+
+## Notes
+
+When submitting function names and parameter keys to 
+[call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call())
+, you may use any format, the method will know what you mean.
