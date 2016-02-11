@@ -27,3 +27,12 @@ $GraphicMailApi->call('copy_mailing_list', [
    'new_name' => 'My new mailing list',
 ]);
 ```
+
+### Example response
+The data field is always `NULL` for this function.
+```php
+Object(
+   status => OK,
+   data   => NULL
+)
+```
