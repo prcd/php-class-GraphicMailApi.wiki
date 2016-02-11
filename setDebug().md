@@ -1,0 +1,20 @@
+```php
+$GraphicMailApi->setDebug($option);
+```
+
+Input | ? | Notes
+---|---|---
+`$option`|required|Must be a string, `params`, `response` or `off`
+
+## Description
+
+For use when debuging, default is `off`. When set, `call()` will return the data below,  
+`params` - The parameters submitted to the class, after processing   
+`response` - The original string returned by GraphicMail
+
+## Returns
+`true` on success.
+
+##Exceptions
+
+Will throw an exception if `$option` is not a valid string.
