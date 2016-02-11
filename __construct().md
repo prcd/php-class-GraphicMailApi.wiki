@@ -1,5 +1,3 @@
-#__construct()
-
 ```php
 $GraphicMailApi = new GraphicMailApi($username, $password, $format);
 ```
