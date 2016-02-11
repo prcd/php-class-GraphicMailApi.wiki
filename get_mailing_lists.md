@@ -1,0 +1,37 @@
+### Input paramters
+
+Name | Required | Value
+-----|:--------:|------
+`count` | **N** | An integer (*x*), return the *x* most recently created mailing lists
+
+### Notes 
+
+Use this function with the [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) method.
+
+### Example call
+```php
+$GraphicMailApi->call('get_mailing_lists');
+```
+
+### Example response
+If no mailing lists exist, the data field will be `NULL`.
+```php
+Object(
+   status => OK,
+   data => Object(
+      0 => Object(
+         id   => 12345,
+         name => Mailing list name
+      ),
+      1 => Object(
+         id   => 54321,
+         name => Another mailing list
+      ),
+      2 => Object(
+         id   => 98765,
+         name => And another one
+      ),
+      // etc...
+   )
+)
+```
