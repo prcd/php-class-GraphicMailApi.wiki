@@ -11,4 +11,5 @@ setUsername
 setUserPass  
 
 ## Extras
+GraphicMail links  
 Mailing list status codes  
