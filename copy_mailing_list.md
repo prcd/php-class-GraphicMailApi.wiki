@@ -6,10 +6,6 @@ Name | Required | Value
 `new_name` | **Y** | New mailing list name (cannot match an existing list)
 `id`       | **N** | [Mailing list status code](https://github.com/prcd/php-class-GraphicMailApi/wiki/Mailing-list-status-codes) to copy (if omitted, complete list is copied)
 
-### Returns
-
-No data is returned from this call. If status is `OK` the data field will be `NULL`.
-
 ### Gotchas
 
 GraphicMail's API returns an error if the mailing list being copied is empty. A new mailing list is created despite the error. There is no way of knowing the cause of the error so this function will return the status `ERR` if the mailing list being copied is empty.
