@@ -38,5 +38,9 @@ Will throw an exception if function name is invalid or if parameters are missing
 
 ## Notes
 
-For debugging, use setDebug() to get a different response from this method.  
-By default, object keys are in `snake_case`. Use setFormat() to change this.
+For debugging, use 
+[setDebug()](https://github.com/prcd/php-class-GraphicMailApi/wiki/setDebug())
+to get a different response from this method.  
+By default, object keys are in `snake_case`. Use
+[setFormat()](https://github.com/prcd/php-class-GraphicMailApi/wiki/setFormat())
+to change this.
