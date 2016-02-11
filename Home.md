@@ -6,7 +6,7 @@ they are the main methods in this class. The *Call functions* list shows all the
 [`call()`](https://github.com/prcd/php-class-GraphicMailApi/wiki/call())
 and what you can expect to get back.
 
-Once you've checked out those pages, use the sidebar to find what you're looking for.
+Once you've checked out those pages, use the sidebar to learn more.
 
 ## A quick example
 ```php
