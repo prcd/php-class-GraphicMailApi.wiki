@@ -1,3 +1,5 @@
+## [Home](https://github.com/prcd/php-class-GraphicMailApi/wiki)
+
 ## Call functions
 
 
