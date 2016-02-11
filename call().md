@@ -17,16 +17,16 @@ An object containing the response from the call.
 ```php
 // just an example, see the call functions list for specific cases
 Object(
-   status  => OK,             // if requested function is successful status will be OK, otherwise ERR
-   data    => ...             // OK status outputs result here - this maybe a string or further objects
-   message => ...             // ERR status includes a description of the error here
+   status  => OK,         // if requested function is successful status will be OK, otherwise ERR
+   data    => ...         // OK status outputs result here - this maybe a string or further objects
+   message => ...         // ERR status includes a description of the error here
    log     => Object(
-      api_url          => ... // the URL created to make the request with username and password XXX'd
-      function_request => ... // the requested function
+      api_url  => ...     // the URL created to make the request with username and password XXX'd
+      function => ...     // the requested function
       time => Object (
-         api    => ...        // how long the API took to respond
-         script => ...        // how long the script took to process (excluding API response time)
-         total  => ...        // total time to process
+         api    => ...    // how long the API took to respond
+         script => ...    // how long the script took to process (excluding API response time)
+         total  => ...    // total time to process
       )
    ) 
 )
