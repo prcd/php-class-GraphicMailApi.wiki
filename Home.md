@@ -10,8 +10,7 @@ Once you've checked out those pages, use the sidebar to find what you're looking
 
 ## A quick example
 ```php
-
-$GraphicMailApi = new GraphicMailApi('api_username', 'api_password');
+$GraphicMailApi = new GraphicMailApi($api_username, $api_password);
 
 $res = $GraphicMailApi->call('get_mailing_lists');
 
