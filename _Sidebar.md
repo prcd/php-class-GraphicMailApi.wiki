@@ -11,5 +11,5 @@ setUsername
 setUserPass  
 
 ## Extras
-[GraphicMail links](https://github.com/prcd/php-class-GraphicMailApi/wiki/GraphicMail-links)  
 [Mailing list status codes](https://github.com/prcd/php-class-GraphicMailApi/wiki/Mailing-list-status-codes)  
+[GraphicMail links](https://github.com/prcd/php-class-GraphicMailApi/wiki/GraphicMail-links)  
