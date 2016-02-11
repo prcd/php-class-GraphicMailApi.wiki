@@ -8,7 +8,9 @@ Input | ? | Notes
 
 ## Description
 
-For use when debuging, default is `off`. When set, `call()` will return the data below,  
+For use when debuging, default is `off`. When set,
+[call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call())
+will return the data below,  
 `params` - The parameters submitted to the class, after processing   
 `response` - The original string returned by GraphicMail
 
