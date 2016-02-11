@@ -1,7 +1,7 @@
-### Call functions
+## Call functions
 
 
-### Methods
+## Methods
 __construct
 call
 setDebug
@@ -10,5 +10,5 @@ setPassword
 setUsername
 setUserPass
 
-### Extras
+## Extras
 Mailing list status codes
