@@ -16,6 +16,8 @@ GraphicMail's API returns an error if the mailing list being copied is empty. A 
 
 ### Notes 
 
+Use this function with the [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) method.
+
 GraphicMail’s API does not return the ID of the newly created mailing list. One way to get the ID is to request all mailing lists and then search the results for the newly created mailing list’s name.
 
 ### Example call
