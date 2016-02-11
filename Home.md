@@ -14,12 +14,17 @@ $GraphicMailApi = new GraphicMailApi($api_username, $api_password);
 
 $res = $GraphicMailApi->call('get_mailing_lists');
 
-$mailing_lists = $res->data;
+if ($res->status == 'OK') {
+   $mailing_lists = $res->data;
 
-foreach ($mailing_lists as $list) {
-   echo $list->id;
-   echo ' : ';
-   echo $list->name;
-   echo PHP_EOL;
+   foreach ($mailing_lists as $list) {
+      echo $list->id;
+      echo ' : ';
+      echo $list->name;
+      echo PHP_EOL;
+   }
+}
+else {
+   echo $res->message; // if status is not OK, this will be a description of the error
 }
 ```
