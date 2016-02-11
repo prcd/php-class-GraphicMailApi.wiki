@@ -1,7 +1,8 @@
 ## [Wiki home](https://github.com/prcd/php-class-GraphicMailApi/wiki)
 
 ### Call functions
-
+[copy_mailing_list](https://github.com/prcd/php-class-GraphicMailApi/wiki/copy_mailing_list)  
+[create_mailing_list](https://github.com/prcd/php-class-GraphicMailApi/wiki/create_mailing_list)  
 
 ### Methods
 [__construct()](https://github.com/prcd/php-class-GraphicMailApi/wiki/__construct())  
