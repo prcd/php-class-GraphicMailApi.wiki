@@ -8,7 +8,8 @@ Input | ? | Notes
 
 ## Description
 
-Set the format that object keys will be returned in.
+Set the format that object keys will be returned in from 
+[call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()).
 
 ## Returns
 
