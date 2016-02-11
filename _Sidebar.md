@@ -7,10 +7,10 @@
 [__construct()](https://github.com/prcd/php-class-GraphicMailApi/wiki/__construct())  
 [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call())  
 [setDebug()](https://github.com/prcd/php-class-GraphicMailApi/wiki/setDebug())  
-setFormat  
-setPassword  
-setUsername  
-setUserPass  
+[setFormat()](https://github.com/prcd/php-class-GraphicMailApi/wiki/setFormat())  
+[setPassword](https://github.com/prcd/php-class-GraphicMailApi/wiki/setPassword())   
+[setUsername](https://github.com/prcd/php-class-GraphicMailApi/wiki/setUsername())   
+[setUserPass](https://github.com/prcd/php-class-GraphicMailApi/wiki/setUserPass())   
 
 ### Extras
 [Mailing list status codes](https://github.com/prcd/php-class-GraphicMailApi/wiki/Mailing-list-status-codes)  
