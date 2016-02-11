@@ -1,9 +1,9 @@
 To get started check out 
-[`__construct()`](https://github.com/prcd/php-class-GraphicMailApi/wiki/__construct())
+[__construct()](https://github.com/prcd/php-class-GraphicMailApi/wiki/__construct())
 and 
-[`call()`](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()),
+[call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()),
 they are the main methods in this class. The *Call functions* list shows all the options to use with
-[`call()`](https://github.com/prcd/php-class-GraphicMailApi/wiki/call())
+[call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call())
 and what you can expect to get back.
 
 Once you've checked out those pages, use the sidebar to learn more.
