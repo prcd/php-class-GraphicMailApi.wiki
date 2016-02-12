@@ -27,7 +27,7 @@ $this->createQueryParam(NULL,          'ReturnMailingListID', 'true'); // a forc
 ```
 The method `createQueryParam($1, $2, $3)` accepts 3 arguments. 
 
-* `$1` This is how you will declare the parameter with the [[call()|call()]] method. Enter the characters all lowercase and with no spaces, hyphens or underscores. [[call()|call()]] will accept PascalCase, camelCase and snake_case. If the value id `NULL` then the parameter will be sent to GraphicMail's API automatically.
+* `$1` This is how you will declare the parameter with the [[call()|call()]] method. Enter the characters all lowercase and with no spaces, hyphens or underscores so that [[call()|call()]] can accept PascalCase, camelCase and snake_case. If the value id `NULL` then the parameter will be sent to GraphicMail's API automatically.
 * `$2` This is the name of the parameter as expected by GraphicMail's API.
 * `$3` For a forced parameter, this value is what will be sent to GraphicMail's API otherwise, set it as `true` for a required parameter or omit it for an optional parameter.
 
