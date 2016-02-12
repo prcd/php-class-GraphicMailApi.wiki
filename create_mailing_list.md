@@ -1,8 +1,8 @@
 ### Input paramters
 
-Name | Required | Value
------|:--------:|------
-`name` | **Y** | New mailing list name (cannot match an existing list)
+Name | ? | Value
+-----|---|------
+`name` | required | New mailing list name (cannot match an existing list)
 
 ### Notes
 
