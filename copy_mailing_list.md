@@ -18,13 +18,13 @@ GraphicMail’s API does not return the ID of the newly created mailing list. On
 
 ### Example call
 ```php
-$GraphicMailApi->call('copy_mailing_list', [
+$result = $GraphicMailApi->call('copy_mailing_list', [
    'id'       => '12345',
    'new_name' => 'My new mailing list',
 ]);
 ```
 
-### Example response
+### Example result
 The data field is always `NULL` for this function.
 ```php
 Object(
