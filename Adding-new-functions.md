@@ -38,7 +38,7 @@ $rtn['message'] = 'A description of the error';
 or if the request was successful,
 ```php
 $rtn['status']  = 'OK';
-$rtn['data'] = 'A string with the result, or more arrays';
+$rtn['data'] = ['result' => 'An array of data holding the result'];
 ```
 Below is a complete file example for a basic response. In this case the API returns a string `0|Error description` if an error occured or `1|AN_ID` if the request was successful.  
 ```php
