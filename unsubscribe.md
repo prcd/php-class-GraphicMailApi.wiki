@@ -19,7 +19,7 @@ $result = $GraphicMailApi->call('unsubscribe',[
 ```
 
 ### Example result
-```php
+```
 Object(
    status => OK,
    data => Object(
