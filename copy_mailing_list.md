@@ -4,7 +4,7 @@ Name | Required | Value
 -----|:--------:|------
 `id`       | **Y** | Mailing list ID to copy
 `new_name` | **Y** | New mailing list name (cannot match an existing list)
-`id`       | **N** | [Mailing list status code](https://github.com/prcd/php-class-GraphicMailApi/wiki/Mailing-list-status-codes) to copy (if omitted, complete list is copied)
+`status`   | **N** | [Mailing list status code](https://github.com/prcd/php-class-GraphicMailApi/wiki/Mailing-list-status-codes) to copy (if omitted, complete list is copied)
 
 ### Gotchas
 
