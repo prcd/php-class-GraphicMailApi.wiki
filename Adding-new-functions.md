@@ -1,9 +1,14 @@
 To add a function to the class follow these steps...
 
+1. [Update function list](#update-function-list)
+2. [Create function folder](#create-function-folder)
+3. [Declare parameters](#declare-parameters)
+4. [Handle the response](#handle-the-response)
+5. [Test your work](#test-your-work)
+
 ### Update function list
 
-1. Open the file **GraphicMailApi/class-files/functionList.php**.
-2. Add new function details to the array as instructed in the file.
+Open the file **GraphicMailApi/class-files/functionList.php** and add new function details to the array as instructed in the file.
 
 ### Create function folder
 
