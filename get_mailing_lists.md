@@ -10,12 +10,12 @@ Use this function with the [call()](https://github.com/prcd/php-class-GraphicMai
 
 ### Example call
 ```php
-$GraphicMailApi->call('get_mailing_lists',[
+$result = $GraphicMailApi->call('get_mailing_lists',[
    'count' => '5',
 ]);
 ```
 
-### Example response
+### Example result
 If no mailing lists exist, the data field will be `NULL`.
 ```php
 Object(
