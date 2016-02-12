@@ -26,7 +26,7 @@ $result = $GraphicMailApi->call('copy_mailing_list', [
 
 ### Example result
 The data field is always `NULL` for this function.
-```php
+```
 Object(
    status => OK,
    data   => NULL
