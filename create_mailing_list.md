@@ -16,7 +16,7 @@ $result = $GraphicMailApi->call('create_mailing_list', [
 ```
 
 ### Example result
-```php
+```
 Object(
    status => OK,
    data   => Object(
