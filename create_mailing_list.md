@@ -10,12 +10,12 @@ Use this function with the [call()](https://github.com/prcd/php-class-GraphicMai
 
 ### Example call
 ```php
-$GraphicMailApi->call('create_mailing_list', [
+$result = $GraphicMailApi->call('create_mailing_list', [
    'name' => 'My new mailing list',
 ]);
 ```
 
-### Example response
+### Example result
 ```php
 Object(
    status => OK,
