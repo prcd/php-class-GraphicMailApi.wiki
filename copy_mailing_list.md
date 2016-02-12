@@ -1,10 +1,10 @@
 ### Input paramters
 
-Name | Required | Value
------|:--------:|------
-`id`       | **Y** | Mailing list ID to copy
-`new_name` | **Y** | New mailing list name (cannot match an existing list)
-`status`   | **N** | [Mailing list status code](https://github.com/prcd/php-class-GraphicMailApi/wiki/Mailing-list-status-codes) to copy (if omitted, complete list is copied)
+Name | ? | Value
+-----|---|------
+`id`       | required | Mailing list ID to copy
+`new_name` | required | New mailing list name (cannot match an existing list)
+`status`   | optional | [Mailing list status code](https://github.com/prcd/php-class-GraphicMailApi/wiki/Mailing-list-status-codes) to copy (if omitted, complete list is copied)
 
 ### Gotchas
 
