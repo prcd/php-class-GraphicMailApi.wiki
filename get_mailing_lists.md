@@ -10,7 +10,9 @@ Use this function with the [call()](https://github.com/prcd/php-class-GraphicMai
 
 ### Example call
 ```php
-$GraphicMailApi->call('get_mailing_lists');
+$GraphicMailApi->call('get_mailing_lists',[
+   'count' => '5',
+]);
 ```
 
 ### Example response
