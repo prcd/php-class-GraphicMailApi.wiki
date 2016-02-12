@@ -9,6 +9,7 @@ and what you can expect to get back.
 Once you've checked out those pages, use the sidebar to learn more.
 
 ## A quick example
+Get all mailing lists for an account.
 ```php
 $GraphicMailApi = new GraphicMailApi($api_username, $api_password);
 
