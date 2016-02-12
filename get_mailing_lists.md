@@ -1,8 +1,8 @@
 ### Input paramters
 
-Name | Required | Value
------|:--------:|------
-`count` | **N** | An integer (*x*), return the *x* most recently created mailing lists
+Name | ? | Value
+-----|---|------
+`count` | optional | An integer (*x*), return the *x* most recently created mailing lists
 
 ### Notes 
 
