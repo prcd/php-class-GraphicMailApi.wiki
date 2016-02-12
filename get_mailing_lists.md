@@ -17,7 +17,7 @@ $result = $GraphicMailApi->call('get_mailing_lists',[
 
 ### Example result
 If no mailing lists exist, the data field will be `NULL`.
-```php
+```
 Object(
    status => OK,
    data => Object(
