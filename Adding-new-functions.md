@@ -9,7 +9,7 @@ To add a function to the class follow these steps...
 
 Create a new folder in **GraphicMailApi/class-files/** named as the key you just added to the function list.
 
-### Declaring parameters
+### Declare parameters
 
 If the function can accept parameters, create a file in your new folder called **params.php**
 
@@ -26,7 +26,7 @@ The method `createQueryParam($1, $2, $3)` accepts 3 arguments.
 * `$2` This is the name of the parameter as expected by GraphicMail's API.
 * `$3` For a forced parameter, this value is what will be sent to GraphicMail's API otherwise, set it as `true` for a required parameter or omit it for an optional parameter.
 
-### Handling the response
+### Handle the response
 
 Create a file in your new folder called **handler.php**
 
