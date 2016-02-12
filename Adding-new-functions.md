@@ -35,15 +35,17 @@ The method `createQueryParam($1, $2, $3)` accepts 3 arguments.
 
 Create a file in your new folder called **handler.php**
 
-The class variable `$this->result` holds the response from GraphicMail's API. The request you made will determine what data has been returned. When the script in this file finishes the array `$rtn` must have some data added to it. If there is an error,
+The class variable `$this->result` holds the response from GraphicMail's API. The request you made will determine what data has been returned. When the script in this file finishes the array `$rtn` must have some data added to it. 
+
+If there is an error,
 ```php
 $rtn['status']  = 'ERR';
 $rtn['message'] = 'A description of the error';
 ```
 or if the request was successful,
 ```php
-$rtn['status']  = 'OK';
-$rtn['data'] = ['result' => 'An array of data holding the result'];
+$rtn['status'] = 'OK';
+$rtn['data']   = ['result' => 'An array of data holding the result'];
 ```
 Below is a complete file example for a basic response. In this case the API returns a string `0|Error description` if an error occured or `1|AN_ID` if the request was successful.  
 ```php
