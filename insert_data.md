@@ -12,7 +12,7 @@ Name | ? | Value
 
 * At least 1 `col_{X}` value is required.
 * Data string length must not exceed 250 characters. 
-* If the field type has been set to date, the format must be `YYYY/MM/DD`.
+* If column the field type has been set to date, the format must be `YYYY/MM/DD`, `date('Y/m/d')`.
 
 Use this function with the [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) method.
 
