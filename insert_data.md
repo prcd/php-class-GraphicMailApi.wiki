@@ -1,0 +1,42 @@
+### Input paramters
+
+Name | ? | Value
+-----|---|------
+`id` | required | Dataset ID to insert/update
+`email` | required | Email address
+`mobile_number` | optional | Mobile number
+`col_1` | optional | Data for column 1
+`col_X` | optional | Data for column X
+`col_25` | optional | Data for column 25
+
+### Notes 
+
+* At least 1 column value is required.
+* Data string length must not exceed 250 characters. 
+* If the field type has been set to date, the format must be `YYYY/MM/DD`.
+
+Use this function with the [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) method.
+
+### Example call
+```php
+$result = $GraphicMailApi->call('insert_data',[
+   'id' => '12345',
+   'email' => 'email@address.com',
+   'col_1' => $column_1_data,
+   'col_2' => $column_2_data,
+   'col_3' => $column_3_data,
+// ... any other column data up to 25
+]);
+```
+
+### Example result
+A successful call will return a group of nested objects including...
+```
+(
+   status => OK,
+   data => (
+      insert => 1,
+      update => 0
+   )
+)
+```
