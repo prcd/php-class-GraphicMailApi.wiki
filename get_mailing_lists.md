@@ -15,8 +15,11 @@ $result = $GraphicMailApi->call('get_mailing_lists',[
 ]);
 ```
 
+
 ### Example result
-If no mailing lists exist, the data field will be `NULL`.
+
+A successful [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) will return a group of nested objects including...
+
 ```
 Object(
    status => OK,
@@ -37,3 +40,5 @@ Object(
    )
 )
 ```
+
+If no mailing lists exist, the data field will be `NULL`.
