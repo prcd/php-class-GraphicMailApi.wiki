@@ -25,10 +25,11 @@ $result = $GraphicMailApi->call('copy_mailing_list', [
 ```
 
 ### Example result
-The data field is always `NULL` for this function.
+A successful call will return a group of nested objects including...
 ```
 Object(
    status => OK,
    data   => NULL
 )
 ```
+The data field is always `NULL` for this function.
