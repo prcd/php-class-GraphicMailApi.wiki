@@ -8,7 +8,7 @@ Name | ? | Value
 
 ### Notes 
 
-Use this function with the [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) method.
+Use this function with the [call()](call()) method.
 
 ### Example call
 ```php
@@ -20,12 +20,12 @@ $result = $GraphicMailApi->call('unsubscribe',[
 
 ### Example result
 
-A successful [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) will return a group of nested objects including...
+A successful [call()](call()) will return a group of nested objects including...
 
 ```
-Object(
+(
    status => OK,
-   data => Object(
+   data => (
       already_unsubscribed => 1
    )
 )
