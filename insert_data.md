@@ -14,7 +14,7 @@ Name | ? | Value
 * Data string length must not exceed 250 characters. 
 * If column the field type has been set to date, the format must be `YYYY/MM/DD`, `date('Y/m/d')`.
 
-Use this function with the [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) method.
+Use this function with the [call()](call()) method.
 
 ### Example call
 ```php
@@ -31,7 +31,7 @@ $result = $GraphicMailApi->call('insert_data',[
 
 ### Example result
 
-A successful [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) will return a group of nested objects including...
+A successful [call()](call()) will return a group of nested objects including...
 
 ```
 (
