@@ -20,7 +20,7 @@ $result = $GraphicMailApi->call('create_mailing_list', [
 
 ### Example result
 
-A successful call will return a group of nested objects including...
+A successful [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) will return a group of nested objects including...
 
 ```
 Object(
