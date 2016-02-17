@@ -6,7 +6,7 @@ Name | ? | Value
 
 ### Notes 
 
-Use this function with the [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) method.
+Use this function with the [call()](call()) method.
 
 ### Example call
 ```php
@@ -18,21 +18,21 @@ $result = $GraphicMailApi->call('get_mailing_lists',[
 
 ### Example result
 
-A successful [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) will return a group of nested objects including...
+A successful [call()]call()) will return a group of nested objects including...
 
 ```
-Object(
+(
    status => OK,
-   data => Object(
-      0 => Object(
+   data => (
+      0 => (
          id   => 12345,
          name => Mailing list name
       ),
-      1 => Object(
+      1 => (
          id   => 54321,
          name => Another mailing list
       ),
-      2 => Object(
+      2 => (
          id   => 98765,
          name => And another one
       ),
