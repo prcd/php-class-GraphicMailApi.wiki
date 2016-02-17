@@ -29,8 +29,11 @@ $result = $GraphicMailApi->call('insert_data',[
 ]);
 ```
 
+
 ### Example result
+
 A successful call will return a group of nested objects including...
+
 ```
 (
    status => OK,
@@ -40,3 +43,5 @@ A successful call will return a group of nested objects including...
    )
 )
 ```
+
+`insert` and `update` will be `1` and `0` or `0` and `1` respectively depending on whether the data was inserted or updated.
