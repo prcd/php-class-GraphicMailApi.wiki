@@ -26,9 +26,9 @@ $result = $GraphicMailApi->call('subscribe',[
 A successful [call()](call()) will return a group of nested objects including...
 
 ```
-Object(
+(
    status => OK,
-   data => Object(
+   data => (
       already_subscribed => 1,
       email_id => 123456
    )
