@@ -19,6 +19,9 @@ $result = $GraphicMailApi->call('unsubscribe',[
 ```
 
 ### Example result
+
+A successful [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) will return a group of nested objects including...
+
 ```
 Object(
    status => OK,
@@ -27,4 +30,5 @@ Object(
    )
 )
 ```
+
 `already_unsubscribed` will be `1` or `0` depending on the subscription status prior to the call.
