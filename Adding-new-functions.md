@@ -21,6 +21,7 @@ If the function can accept parameters, create a file in your new folder called *
 Here is an example file content,
 ```php
 <?php
+
 $this->createQueryParam('name',        'NewMailinglist', true);        // a required parameter
 $this->createQueryParam('notrequired', 'NotRequired');                 // an optional parameter
 $this->createQueryParam(NULL,          'ReturnMailingListID', 'true'); // a forced parameter, the third argument is the value sent to GraphicMail's API
