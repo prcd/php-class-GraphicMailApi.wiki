@@ -10,7 +10,7 @@ Name | ? | Value
 
 ### Notes 
 
-* At least 1 column value is required.
+* At least 1 `col_{X}` value is required.
 * Data string length must not exceed 250 characters. 
 * If the field type has been set to date, the format must be `YYYY/MM/DD`.
 
