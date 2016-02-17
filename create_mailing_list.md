@@ -23,9 +23,9 @@ $result = $GraphicMailApi->call('create_mailing_list', [
 A successful [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) will return a group of nested objects including...
 
 ```
-Object(
+(
    status => OK,
-   data   => Object(
+   data   => (
       id => 12345  // new mailing list ID
    )
 )
