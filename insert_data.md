@@ -6,8 +6,7 @@ Name | ? | Value
 `email` | required | Email address
 `mobile_number` | optional | Mobile number
 `col_1` | optional | Data for column 1
-`col_X` | optional | Data for column X
-`col_25` | optional | Data for column 25
+`col_{X}` | optional | Data for column *X* where *X* is an integer from 1 - 25
 
 ### Notes 
 
