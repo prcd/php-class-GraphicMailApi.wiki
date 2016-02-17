@@ -18,10 +18,8 @@ Create a new folder in **GraphicMailApi/class-files/** named as the key you just
 
 If the function can accept parameters, create a file in your new folder called **params.php**
 
-Here is an example file content,
+Here is an example script,
 ```php
-<?php
-
 $this->createQueryParam('name',        'NewMailinglist', true);        // a required parameter
 $this->createQueryParam('notrequired', 'NotRequired');                 // an optional parameter
 $this->createQueryParam(NULL,          'ReturnMailingListID', 'true'); // a forced parameter, the third argument is the value sent to GraphicMail's API
@@ -48,10 +46,8 @@ or if the request was successful,
 $rtn['status'] = 'OK';
 $rtn['data']   = ['result' => 'An array of data holding the result'];
 ```
-Below is a complete file example for a basic response. In this case the API returns a string `0|Error description` if an error occured or `1|AN_ID` if the request was successful.  
+Below is a complete script example for a basic response. In this case the API returns a string `0|Error description` if an error occured or `1|AN_ID` if the request was successful.  
 ```php
-<?php
-
 if ($this->result == '')
 {
 	$rtn['status']  = 'ERR';
