@@ -6,8 +6,8 @@ Name | ? | Value
 `type` | required | Creating a new newsletter or updating existing? Accepts `New` or `Existing`
 `id` | optional | Newsletter ID to update, required if `type` = `Existing`
 `name` | optional | New newsletter name, required if `type` = `New`. Cannot match an existing newsletter
-`replace_images` | optional | Replace relative image paths with complete URL. Accepts `true` or `false`
-`replace_links` | optional | Replace relative link paths with complete URL. Accepts `true` or `false`
+`replace_images` | optional | Replace relative image paths with complete URL? Accepts strings `true` or `false`
+`replace_links` | optional | Replace relative link paths with complete URL? Accepts strings `true` or `false`
 `text_url` | optional | The URL of the text newsletter
 
 ### Notes 
