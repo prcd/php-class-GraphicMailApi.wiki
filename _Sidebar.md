@@ -4,6 +4,7 @@
 [copy_mailing_list](copy_mailing_list)  
 [create_mailing_list](create_mailing_list)  
 [get_mailing_lists](get_mailing_lists)  
+[import_newsletter](import_newsletter)  
 [insert_data](insert_data)  
 [subscribe](subscribe)  
 [unsubscribe](unsubscribe)  
