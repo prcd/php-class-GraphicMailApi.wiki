@@ -18,7 +18,7 @@ $result = $GraphicMailApi->call('get_mailing_lists',[
 
 ### Example result
 
-A successful [call()]call()) will return a group of nested objects including...
+A successful [call()](call()) will return a group of nested objects including...
 
 ```
 (
