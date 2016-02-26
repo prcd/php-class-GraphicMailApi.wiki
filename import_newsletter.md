@@ -14,7 +14,7 @@ Name | ? | Value
 
 * If `type` is `New` then `name` is required and `id` must be omitted.
 * If `type` is `Existing` then `id` is required and `name` must be omitted.
-* The default for `replace_images` and `replace_links` is `false`.
+* The default string for `replace_images` and `replace_links` is `false`.
 
 Use this function with the [call()](call()) method.
 
