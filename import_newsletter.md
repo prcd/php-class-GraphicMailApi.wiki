@@ -22,8 +22,8 @@ Use this function with the [call()](call()) method.
 ```php
 $result = $GraphicMailApi->call('import_newsletter',[
    'html_url' => 'http://www.domain.com/newsletter.php',
-   'type' => 'New',
-   'name' => 'My newsletter',
+   'type'     => 'New',
+   'name'     => 'My newsletter',
 ]);
 ```
 
