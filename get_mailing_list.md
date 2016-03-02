@@ -5,12 +5,15 @@ Name | ? | Value
 `id` | required | The mailing list ID
 `status` | optional | A specific subscripiotn status to return
 
+
 ### Notes 
 
 Use this function with the [call()](call()) method.  
 See [Mailing list status codes](Mailing-list-status-codes) for list of all valid codes.
 
+
 ### Example call
+
 ```php
 $result = $GraphicMailApi->call('get_mailing_list',[
    'id' => '12345',
