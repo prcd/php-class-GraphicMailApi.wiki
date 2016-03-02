@@ -33,7 +33,7 @@ A successful [call()](call()) will return a group of nested objects including...
    status => OK,
    data => (
       name => Data set name
-      set => (
+      row => (
          0 => (
             email         => email@address.com
             mobile_number => 07123456789
