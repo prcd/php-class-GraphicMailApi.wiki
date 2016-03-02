@@ -7,7 +7,7 @@ Name | ? | Value
 
 ### Gotchas
 
-Only named columns are returned with this call (see GraphicMail's user admin area for modifying data sets). Even if there is data, un-named columns will be ignored. This will affect column counts as well. For example, if columns 1-10 are named, 11-15 are not and 16-25 are named then the returned data will show columns 1-20. This is because columns 11-15 have been omitted and 16-25 have been re-named as 11-20. To avoid confusion make sure all columns (even unused ones) are named.
+Only named columns are returned with this call (see GraphicMail's user admin area for modifying data sets). Even if there is data, un-named columns will be ignored. This will affect returned column counts as well. For example, if columns 1-10 are named, 11-15 are not and 16-25 are named then the returned data will show columns 1-20. This is because columns 11-15 have been omitted and 16-25 have been re-named as 11-20. To avoid confusion make sure all columns (even unused ones) are named.
 
 
 ### Notes 
