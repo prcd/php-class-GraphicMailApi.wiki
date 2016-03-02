@@ -20,16 +20,17 @@ A group of nested objects object containing the result of the call.
 ```
 // just an example, see the call functions list for specific cases
 (
-   status  => OK,         // if requested function is successful status will be OK, otherwise ERR
-   data    => ...         // OK status outputs result here - this maybe a string or further objects
-   message => ...         // ERR status includes a description of the error here
+   status  => OK,             // if requested function is successful status will be OK, otherwise ERR
+   data    => ...             // OK status outputs result here - this maybe a string or further objects
+   message => ...             // ERR status includes a description of the error here
    log     => (
-      api_url  => ...     // the URL created to make the request with username and password XXX'd
-      function => ...     // the requested function
+      api_url         => ...  // the URL created to make the request with username and password XXX'd
+      function        => ...  // the requested function
+      response_sample => ...  // up to the first 100 characters of GraphicMail's response
       time =>  (
-         api    => ...    // how long the API took to respond
-         script => ...    // how long the script took to process (excluding API response time)
-         total  => ...    // total time to process
+         api    => ...        // how long the API took to respond
+         script => ...        // how long the script took to process (excluding API response time)
+         total  => ...        // total time to process
       )
    ) 
 )
