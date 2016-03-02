@@ -32,7 +32,8 @@ A successful [call()](call()) will return a group of nested objects including...
 (
    status => OK,
    data => (
-      name => Data set name
+      valid_id => 1
+      name     => Data set name
       row => (
          0 => (
             email         => email@address.com
@@ -54,4 +55,4 @@ A successful [call()](call()) will return a group of nested objects including...
 )
 ```
 
-If the data set is empty, the data field `row` will be `NULL`.
+If the data set is empty, the data field `row` will be `NULL`. If an invalid data set ID was submitted, `valid_id` will be `0` and `name` will be `NULL`.
