@@ -4,6 +4,7 @@
 [copy_mailing_list](copy_mailing_list)  
 [create_mailing_list](create_mailing_list)  
 [delete_email](delete_email)  
+[get_data_set](get_data_set)  
 [get_mailing_list](get_mailing_list)  
 [get_mailing_lists](get_mailing_lists)  
 [import_newsletter](import_newsletter)  
