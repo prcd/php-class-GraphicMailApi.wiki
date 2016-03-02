@@ -11,7 +11,7 @@ Input | ? | Notes
 For use when debuging, default is `off`. When set,
 [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call())
 will return the data below,  
-`params` - The parameters after processing, ready to be sent to GraphicMail   
+`params` - An array of parameters after processing (ready to be sent to GraphicMail)  
 `response` - The original string returned by GraphicMail
 
 ## Returns
