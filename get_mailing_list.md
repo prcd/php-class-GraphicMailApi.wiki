@@ -37,18 +37,18 @@ A successful [call()](call()) will return a group of nested objects including...
    status => OK,
    data => (
       12345670 => (
-         id            => 12345670
-         email_address => another@email.com
-         date          => 2016/02/26 10:48:06
-         status        => U
-         ip_address    =>
+         id         => 12345670
+         email      => another@email.com
+         date       => 2016/02/26 10:48:06
+         status     => U
+         ip_address =>
       ),
       12345678 => (
-         id            => 12345678
-         email_address => email@address.com
-         date          => 2016/02/26 12:48:06
-         status        => S
-         ip_address    =>
+         id         => 12345678
+         email      => email@address.com
+         date       => 2016/02/26 12:48:06
+         status     => S
+         ip_address =>
       ),
       // etc...
    )
@@ -56,3 +56,5 @@ A successful [call()](call()) will return a group of nested objects including...
 ```
 
 If the mailing list was empty (or the mailing list ID was invalid), the data field will be `NULL`.
+
+Each data object contains a duplicate of `email` named `email_address` for backwards compatibility, use `email`.
