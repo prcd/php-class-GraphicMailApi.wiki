@@ -2,7 +2,7 @@
 
 Name | ? | Value
 -----|---|------
-`id` | required | Dataset ID to insert/update
+`id` | required | Data set ID to insert/update
 `email` | required | Email address
 `mobile_number` | optional | Mobile number
 `col_1` | optional | Data for column 1
