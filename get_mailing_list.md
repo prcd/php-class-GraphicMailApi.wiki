@@ -15,7 +15,8 @@ There is no way of distinguishing between a result for an empty mailing list and
 
 Use this function with the [call()](call()) method.  
 Results are ordered by email addresses ascending.  
-See [Mailing list status codes](Mailing-list-status-codes) for list of all valid codes.
+See [Mailing list status codes](Mailing-list-status-codes) for list of all valid codes.  
+The returned data item, ID is the email ID which appears to be the same for identical email addresses accross different mailing lists.
 
 
 ### Example call
