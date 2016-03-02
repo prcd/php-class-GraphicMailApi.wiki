@@ -54,4 +54,4 @@ A successful [call()](call()) will return a group of nested objects including...
 )
 ```
 
-If the mailing list was empty (or the mailing list ID was invalid), the data field will be `NULL`.
+If the data set is empty, the data field `row` will be `NULL`.
