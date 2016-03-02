@@ -35,4 +35,4 @@ A successful [call()](call()) will return a group of nested objects including...
 )
 ```
 
-`already_subscribed` will be `1` or `0` depending on the subscription status prior to the call. `email_id` is the ID that GraphiMail has assigned to the email. This can be used in some calls inplace of an email address.
+`already_subscribed` will be `1` or `0` depending on the subscription status prior to the call. `email_id` is the ID that GraphiMail has assigned to the email. This can be used in some calls in place of an email address.
