@@ -32,25 +32,27 @@ A successful [call()](call()) will return a group of nested objects including...
 (
    status => OK,
    data => (
-      valid_id => 1
-      name     => Data set name
+      valid_id => 1,
+      name     => Data set name,
       row => (
          0 => (
-            email         => email@address.com
-            mobile_number => 07123456789
-            password      => 
-            col_1         => Joe
-            col_2         => Bloggs
+            email         => email@address.com,
+            mobile_number => 07123456789,
+            password      => ,
+            col_1         => Joe,
+            col_2         => Bloggs,
             // etc...
          ),
          1 => (
-            email         => another@email.com
-            mobile_number => 
-            password      => 
-            col_1         => Freda
-            col_2         => Smith
+            email         => another@email.com,
+            mobile_number => ,
+            password      => ,
+            col_1         => Freda,
+            col_2         => Smith,
             // etc...
          ),
+         // etc...
+      )
    )
 )
 ```
