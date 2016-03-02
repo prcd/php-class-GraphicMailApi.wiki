@@ -14,6 +14,7 @@ There is no way of distinguishing between a result for an empty mailing list and
 ### Notes 
 
 Use this function with the [call()](call()) method.  
+Results are ordered by email addresses ascending.  
 See [Mailing list status codes](Mailing-list-status-codes) for list of all valid codes.
 
 
@@ -34,18 +35,18 @@ A successful [call()](call()) will return a group of nested objects including...
 (
    status => OK,
    data => (
+      12345670 => (
+         id            => 12345670
+         email_address => another@email.com
+         date          => 2016/02/26 10:48:06
+         status        => U
+         ip_address    =>
+      ),
       12345678 => (
          id            => 12345678
          email_address => email@address.com
          date          => 2016/02/26 12:48:06
          status        => S
-         ip_address    =>
-      ),
-      12345679 => (
-         id            => 12345679
-         email_address => another@email.com
-         date          => 2016/02/26 10:48:06
-         status        => U
          ip_address    =>
       ),
       // etc...
