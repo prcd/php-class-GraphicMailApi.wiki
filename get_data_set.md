@@ -55,4 +55,6 @@ A successful [call()](call()) will return a group of nested objects including...
 )
 ```
 
-If the data set is empty, the data field `row` will be `NULL`. If an invalid data set ID was submitted, `valid_id` will be `0` and `name` will be `NULL`.
+If data set is empty, the data field `row` will be `NULL`. 
+
+If an invalid data set ID is submitted, `valid_id` = `0` and `name` = `NULL`.
