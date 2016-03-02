@@ -27,7 +27,7 @@ A group of nested objects object containing the result of the call.
       api_url         => ...  // the URL created to make the request with username and password XXX'd
       function        => ...  // the requested function as submitted to the class
       response_sample => ...  // up to the first 100 characters of GraphicMail's response
-      time =>  (
+      time => (
          api    => ...        // how long the API took to respond
          script => ...        // how long the script took to process (excluding API response time)
          total  => ...        // total time to process
