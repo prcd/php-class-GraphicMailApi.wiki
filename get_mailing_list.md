@@ -8,7 +8,7 @@ Name | ? | Value
 
 ### Gotchas
 
-There is no way of distinguishing between a result for an empty mailing list and a result for a mailinglist ID that does not exist. Both situations will return `NULL` in the data field. To check for valid mailing list IDs use function [get_mailing_lists](get_mailing_lists).
+**!** There is no way of distinguishing between a result for an empty mailing list and a result for a mailinglist ID that does not exist. Both situations will return `NULL` in the data field. To check for valid mailing list IDs use function [get_mailing_lists](get_mailing_lists).
 
 
 ### Notes 
