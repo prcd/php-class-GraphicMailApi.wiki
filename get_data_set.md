@@ -7,7 +7,9 @@ Name | ? | Value
 
 ### Gotchas
 
-Only named columns are returned with this call, even if there is data assigned to the column. (See GraphicMail's admin area for modifying data sets.) This also affects returned column counts. For example, if columns 1-10 are named, 11-15 are not and 16-25 are named then the returned data will show columns 1-20. This is because columns 11-15 have been omitted and 16-25 have been re-named as 11-20. To avoid confusion make sure all columns (even unused ones) are named.
+**!** Only named columns are returned with this call, even if there is data assigned to the column. (See GraphicMail's admin area for modifying data sets.) This also affects returned column counts. For example, if columns 1-10 are named, 11-15 are not and 16-25 are named then the returned data will show columns 1-20. This is because columns 11-15 have been omitted and 16-25 have been re-named as 11-20. To avoid confusion make sure all columns (even unused ones) are named.
+
+**!** Date fields may be returned in different formats. I have seen dates returned as `YYYY/MM/DD` and `YYYY-MM-DD`. A `str_replace()` will keep this consistent. Possible cause - data submitted via the API seems to be stored using a `/` separator and dates entered via GraphicMail's admin area uses a `-` separator... awesome!
 
 
 ### Notes 
