@@ -8,7 +8,7 @@ Name | ? | Value
 
 ### Gotchas
 
-GraphicMail's API returns an error if the mailing list being copied is empty. A new mailing list is created despite the error. There is no way of knowing the cause of the error so this function will return the status `ERR` if the mailing list being copied is empty.
+**!** GraphicMail's API returns an error if the mailing list being copied is empty. A new mailing list is created despite the error. There is no way of knowing the cause of the error so this function will return the status `ERR` if the mailing list being copied is empty.
 
 ### Notes 
 
