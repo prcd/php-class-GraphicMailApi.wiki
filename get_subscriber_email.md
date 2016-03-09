@@ -35,7 +35,7 @@ A successful [call()](call()) will return a group of nested objects including...
             name   => Mailing list name,
             email  => email@address.com,
             status => S,
-            date   => 02/03/2016 04:54
+            date   => 02/03/2016 04:54  // DD/MM/YYYY HH:MM
          ),
          // etc...
       )
@@ -43,7 +43,7 @@ A successful [call()](call()) will return a group of nested objects including...
          0 => (
             id            => 12345,
             name          => Data set name,
-            last_saved    => 3/9/2016 3:55:32 AM,
+            last_saved    => 3/9/2016 3:55:32 AM,  // D/M/YYYY H:MM:SS AM
             mobile_number => 01234567890,
             col => (
                1 => (
