@@ -11,6 +11,8 @@ Use this function with the [call()](call()) method.
 
 If `email` does not exist on any mailing lists or in any data sets, `status` will be `OK` and data fields `mailing_list` and `data_set` will be `NULL`.
 
+Returned dates are as expected by GraphicMail. Mailing list date appears to be `DD/MM/YYYY HH:MM` where day, month, hour and minute are always 2 characters (leading 0s if needed). Data set date appears to be `D/M/YYYY H:MM:SS AM` where day, month and hour are integers and minutes and seconds are always two characters (with leading 0s if needed).
+
 
 ### Example call
 ```php
