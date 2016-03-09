@@ -23,7 +23,7 @@ Returned dates are as expected by GraphicMail. Mailing list date appears to be `
 
 ### Example call
 ```php
-$result = $GraphicMailApi->call('get_subscriber_email', [
+$result = $GraphicMailApi->call('get_subscriber_info', [
    'email' => 'email@address.com'
 ]);
 ```
