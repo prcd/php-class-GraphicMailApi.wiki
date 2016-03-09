@@ -15,7 +15,7 @@ If `email` does not exist on any mailing lists or in any data sets, `status` wil
 ### Example call
 ```php
 $result = $GraphicMailApi->call('get_subscriber_email', [
-   'email'           => 'email@address.com'
+   'email' => 'email@address.com'
 ]);
 ```
 
