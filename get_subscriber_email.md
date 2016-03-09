@@ -65,7 +65,8 @@ A successful [call()](call()) will return a group of nested objects including...
                   value => Giraffe
                )
             )
-         )
+         ),
+         // etc...
       )
    )
 )
