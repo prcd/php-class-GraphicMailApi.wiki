@@ -9,6 +9,8 @@ Name | ? | Value
 
 **!** Data set column date fields may be returned in different formats. I have seen dates returned as `YYYY/MM/DD` and `YYYY-MM-DD`. A `str_replace()` will keep this consistent. Possible cause - data submitted via the API seems to be stored using a `/` separator and dates entered via GraphicMail's admin area uses a `-` separator... awesome!
 
+**!** Any mailing lists with a name begining `Deleted_` will be ignored from the returned results. When retrieving results via the API, I've seen mailing lists included that the subscriber has been deleted from with the name changed to something like `Deleted_6_3_2_2016 10:14:06 AM`. The only work around I've got is to ignore list names begining `Deleted_`. 
+
 
 ### Notes 
 
