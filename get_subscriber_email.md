@@ -52,17 +52,17 @@ A successful [call()](call()) will return a group of nested objects including...
             mobile_number => 01234567890,
             col => (
                1 => (
-                  name => Column name,
-                  data => Column value
+                  name  => Column name,
+                  value => Column value
                ),
                2 => (
-                  name => First name,
-                  data => John
+                  name  => First name,
+                  value => John
                ),
                // ...
                25 => (
-                  name => Favourite animal,
-                  data => Giraffe
+                  name  => Favourite animal,
+                  value => Giraffe
                )
             )
          )
