@@ -14,6 +14,11 @@ If `email` does not exist on any mailing lists or in any data sets, `status` wil
 Returned dates are as expected by GraphicMail. Mailing list date appears to be `DD/MM/YYYY HH:MM` where day, month, hour and minute are always 2 characters (leading 0s if needed). Data set date appears to be `D/M/YYYY H:MM:SS AM` where day, month and hour are integers and minutes and seconds are always two characters (with leading 0s if needed).
 
 
+### Gotchas
+
+**!** Date fields may be returned in different formats. I have seen dates returned as `YYYY/MM/DD` and `YYYY-MM-DD`. A `str_replace()` will keep this consistent. Possible cause - data submitted via the API seems to be stored using a `/` separator and dates entered via GraphicMail's admin area uses a `-` separator... awesome!
+
+
 ### Example call
 ```php
 $result = $GraphicMailApi->call('get_subscriber_email', [
