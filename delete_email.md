@@ -34,6 +34,6 @@ A successful [call()](call()) will return a group of nested objects including...
    )
 )
 ```
-Data field `email_deleted` will be `0` or `1`. If the email address was subscribed to the submitted mailing list then it will have been deleted (`1`) otherwise no action occured (`0`). 
+Data field `email_deleted` will be `0` or `1`. If the email address was listed on the submitted mailing list then it will have been deleted (`1`) otherwise no action occured (`0`). 
 
 An invalid email address and/or mailing list ID will return a status `OK` with data field `email_deleted` as `0`.
