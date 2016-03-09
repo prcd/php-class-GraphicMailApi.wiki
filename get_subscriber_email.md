@@ -1,0 +1,67 @@
+### Input paramters
+
+Name | ? | Value
+-----|---|------
+`email` | required | The email address to get details for
+
+
+### Notes 
+
+Use this function with the [call()](call()) method.  
+
+If `email` does not exist on any mailing lists or in any data sets, `status` will be `OK` and data fields `mailing_list` and `data_set` will be `NULL`.
+
+
+### Example call
+```php
+$result = $GraphicMailApi->call('get_subscriber_email', [
+   'email'           => 'email@address.com'
+]);
+```
+
+
+### Example result
+
+A successful [call()](call()) will return a group of nested objects including...
+```
+(
+   status => OK,
+   data   => (
+      mailing_list => (
+         0 => (
+            id     => 123456,
+            name   => Mailing list name,
+            email  => email@address.com,
+            status => S,
+            date   => 02/03/2016 04:54
+         ),
+         // etc...
+      )
+      data_set => (
+         0 => (
+            id            => 12345,
+            name          => Data set name,
+            last_saved    => 3/9/2016 3:55:32 AM,
+            mobile_number => 01234567890,
+            col => (
+               1 => (
+                  name => Column name,
+                  data => Column value
+               ),
+               2 => (
+                  name => First name,
+                  data => John
+               ),
+               // ...
+               25 => (
+                  name => Favourite animal,
+                  data => Giraffe
+               )
+            )
+         )
+      )
+   )
+)
+```
+
+If email address doesn't exist on any mailing lists then `mailing_list` will be `NULL` and if email address doesn't exist in any data sets then `data_set` will be `NULL`.
