@@ -7,7 +7,7 @@ Name | ? | Value
 
 ### Gotchas
 
-**!** Date fields may be returned in different formats. I have seen dates returned as `YYYY/MM/DD` and `YYYY-MM-DD`. A `str_replace()` will keep this consistent. Possible cause - data submitted via the API seems to be stored using a `/` separator and dates entered via GraphicMail's admin area uses a `-` separator... awesome!
+**!** Data set column date fields may be returned in different formats. I have seen dates returned as `YYYY/MM/DD` and `YYYY-MM-DD`. A `str_replace()` will keep this consistent. Possible cause - data submitted via the API seems to be stored using a `/` separator and dates entered via GraphicMail's admin area uses a `-` separator... awesome!
 
 
 ### Notes 
