@@ -50,20 +50,18 @@ A successful [call()](call()) will return a group of nested objects including...
             name          => Data set name,
             last_saved    => 3/9/2016 3:55:32 AM,  // D/M/YYYY H:MM:SS AM
             mobile_number => 01234567890,
-            col => (
-               1 => (
-                  name  => Column name,
-                  value => Column value
-               ),
-               2 => (
-                  name  => First name,
-                  value => John
-               ),
-               // ...
-               25 => (
-                  name  => Favourite animal,
-                  value => Giraffe
-               )
+            col_1 => (
+               name  => Column name,
+               value => Column value
+            ),
+            col_2 => (
+               name  => First name,
+               value => John
+            ),
+            // ...
+            col_25 => (
+               name  => Favourite animal,
+               value => Giraffe
             )
          ),
          // etc...
