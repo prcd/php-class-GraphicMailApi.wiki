@@ -7,7 +7,7 @@
 [get_data_set](get_data_set)  
 [get_mailing_list](get_mailing_list)  
 [get_mailing_lists](get_mailing_lists)  
-[get_subscriber_email](get_subscriber_email)  
+[get_subscriber_info](get_subscriber_info)  
 [import_newsletter](import_newsletter)  
 [insert_data](insert_data)  
 [subscribe](subscribe)  
