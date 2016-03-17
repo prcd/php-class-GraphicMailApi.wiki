@@ -3,6 +3,7 @@
 ### Call functions
 [copy_mailing_list](copy_mailing_list)  
 [create_mailing_list](create_mailing_list)  
+[create_sub_account](create_sub_account)  
 [delete_from_data_set](delete_from_data_set)  
 [delete_email](delete_email)  
 [get_data_set](get_data_set)  
