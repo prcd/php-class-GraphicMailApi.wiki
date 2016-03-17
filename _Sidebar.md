@@ -1,6 +1,7 @@
 ## [Wiki home](https://github.com/prcd/php-class-GraphicMailApi/wiki)
 
 ### Call functions
+[copy_data_set](copy_data_set)  
 [copy_mailing_list](copy_mailing_list)  
 [create_mailing_list](create_mailing_list)  
 [create_sub_account](create_sub_account)  
