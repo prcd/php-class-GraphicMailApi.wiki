@@ -10,6 +10,7 @@
 [get_mailing_list](get_mailing_list)  
 [get_mailing_lists](get_mailing_lists)  
 [get_subscriber_info](get_subscriber_info)  
+[get_sub_account_id](get_sub_account_id)  
 [import_newsletter](import_newsletter)  
 [insert_data](insert_data)  
 [subscribe](subscribe)  
