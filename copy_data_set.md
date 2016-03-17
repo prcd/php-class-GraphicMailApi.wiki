@@ -17,7 +17,7 @@ If an invalid data set ID is submitted, returned status is `ERR`.
 ### Example call
 ```php
 $result = $GraphicMailApi->call('copy_data_set', [
-   'data_set_id'       => '12345',
+   'data_set_id'       => '123456',
    'new_data_set_name' => 'My new data set',
 ]);
 ```
