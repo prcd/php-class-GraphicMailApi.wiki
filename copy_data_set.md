@@ -29,7 +29,7 @@ A successful [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call
    status => OK,
    data => (
      id => 456789
-  )
+   )
 )
 ```
 The new data set's ID is returned.
