@@ -10,7 +10,8 @@ Name | ? | Value
 
 ### Notes 
 
-Use this function with the [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) method.
+Use this function with the [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) method.  
+If an invalid data set ID is submitted, returned status is `ERR`.
 
 
 ### Example call
