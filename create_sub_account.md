@@ -31,6 +31,4 @@ A successful [call()](call()) will return a group of nested objects including...
    data   => NULL
 )
 ```
-Data field is always `NULL` for this call, no details are returned. In order to get the newly created account's ID use function get_sub_account_id.
-
-An invalid email address and/or mailing list ID will return a status `OK` with data field `email_deleted` as `0`.
+Data field is always `NULL` for this call, no details are returned. In order to get the newly created sub account's ID, use function [get_sub_account_id](get_sub_account_id).
