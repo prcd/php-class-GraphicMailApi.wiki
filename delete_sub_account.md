@@ -29,6 +29,4 @@ A successful [call()](call()) will return a group of nested objects including...
    )
 )
 ```
-Data field `sub_account_deleted` will be `0` or `1`. If the sub account existed then it will have been deleted (`1`) otherwise no action occured (`0`). 
-
-An invalid email address and/or mailing list ID will return a status `OK` with data field `email_deleted` as `0`.
+Data field `sub_account_deleted` will be `0` or `1`. If the sub account existed then it will have been deleted (`1`) otherwise no action occured (`0`).
