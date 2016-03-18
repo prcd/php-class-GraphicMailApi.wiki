@@ -2,7 +2,7 @@
 
 Name | ? | Value
 -----|---|------
-`data_set_id` | required | ID of data set to copy
+`data_set_id` | required | ID of data set to rename
 `new_name` | required | New data set name (cannot match an existing data set)
 
 
@@ -23,7 +23,7 @@ $result = $GraphicMailApi->call('rename_data_set', [
 
 ### Example result
 
-A successful [call()](https://github.com/prcd/php-class-GraphicMailApi/wiki/call()) will return a group of nested objects including...
+A successful [call()](call()) will return a group of nested objects including...
 
 ```
 (
