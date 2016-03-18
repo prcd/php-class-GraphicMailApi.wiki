@@ -8,6 +8,7 @@
 [delete_from_data_set](delete_from_data_set)  
 [delete_email](delete_email)  
 [get_data_set](get_data_set)  
+[get_data_sets](get_data_sets)  
 [get_mailing_list](get_mailing_list)  
 [get_mailing_lists](get_mailing_lists)  
 [get_sub_account_id](get_sub_account_id)  
