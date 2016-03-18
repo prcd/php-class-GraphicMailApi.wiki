@@ -15,6 +15,7 @@
 [get_subscriber_info](get_subscriber_info)  
 [import_newsletter](import_newsletter)  
 [insert_data](insert_data)  
+[rename_data_set](rename_data_set)  
 [subscribe](subscribe)  
 [unsubscribe](unsubscribe)  
 
