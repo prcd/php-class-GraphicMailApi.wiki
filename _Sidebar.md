@@ -7,6 +7,7 @@
 [create_sub_account](create_sub_account)  
 [delete_from_data_set](delete_from_data_set)  
 [delete_email](delete_email)  
+[delete_sub_account](delete_sub_account)  
 [get_data_set](get_data_set)  
 [get_data_sets](get_data_sets)  
 [get_mailing_list](get_mailing_list)  
