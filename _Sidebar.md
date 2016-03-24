@@ -19,6 +19,7 @@
 [rename_data_set](rename_data_set)  
 [subscribe](subscribe)  
 [unsubscribe](unsubscribe)  
+[unsubscribe_all](unsubscribe_all)  
 
 ### Methods
 [__construct()](https://github.com/prcd/php-class-GraphicMailApi/wiki/__construct())  
