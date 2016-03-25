@@ -65,7 +65,7 @@ if ($this->result == '') {
 }
 else if (substr($this->result, 0, 2) == '0|') {
 	$rtn['status']  = 'ERR';
-	$rtn['message'] = substr($this->result,2);
+	$rtn['message'] = substr($this->result, 2);
 }
 else if (substr($this->result, 0, 2) == '1|') {
 	$rtn['status']     = 'OK';
