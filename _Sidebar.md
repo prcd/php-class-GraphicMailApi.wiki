@@ -10,6 +10,7 @@
 [delete_sub_account](delete_sub_account)  
 [get_data_set](get_data_set)  
 [get_data_sets](get_data_sets)  
+[get_encrypted_login](get_encrypted_login)  
 [get_mailing_list](get_mailing_list)  
 [get_mailing_lists](get_mailing_lists)  
 [get_sub_account_id](get_sub_account_id)  
